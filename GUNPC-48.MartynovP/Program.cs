@@ -1,6 +1,6 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
-Console.WriteLine("Enter a number");
+Console.WriteLine("Enter a number");//first commit
 if (int.TryParse(Console.ReadLine(), out int a))
 {
     Console.WriteLine("Enter a second number");
